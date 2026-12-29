@@ -5,6 +5,7 @@ A personal expense tracker built with Python and Streamlit.
 ## Preview
 
 ![Counting Money Dashboard](dashboard.png)
+![Add Expense Page](add-expense.png)
 
 ## Features
 - Add and record expenses
