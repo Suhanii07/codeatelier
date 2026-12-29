@@ -2,6 +2,10 @@
 
 A personal expense tracker built with Python and Streamlit.
 
+## Preview
+
+![Counting Money Dashboard](dashboard.png)
+
 ## Features
 - Add and record expenses
 - Categorise transactions
