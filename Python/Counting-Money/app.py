@@ -408,7 +408,7 @@ st.markdown("""
 .custom-footer {
     position: fixed;
     bottom: 10px;
-    right: 25px;
+    left: 25px;
     z-index: 999999;
     font-family: 'Times New Roman', serif;
     font-size: 11px;
